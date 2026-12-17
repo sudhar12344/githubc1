@@ -1,0 +1,139 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Blood Test Report - Demo</title>
+    <style>
+        body {
+            font-family: Arial;
+            background: #e8eeee;
+            padding: 20px;
+        }
+
+        .report {
+            background: white;
+            max-width: 700px;
+            margin: auto;
+            padding: 25px;
+            border: 2px solid #168c80;
+        }
+
+        h2, h3 {
+            text-align: center;
+            color: #168c80;
+        }
+
+        .demo {
+            text-align: center;
+            color: red;
+            font-weight: bold;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+
+        th, td {
+            border: 1px solid #aaa;
+            padding: 10px;
+            text-align: left;
+        }
+
+        th {
+            background: #d7eeee;
+        }
+
+        .footer {
+            margin-top: 25px;
+            text-align: center;
+            color: red;
+        }
+
+        button {
+            padding: 10px 20px;
+            background: #168c80;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+
+        @media print {
+            button {
+                display: none;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="report">
+
+    <h2>MEDICAL LABORATORY</h2>
+    <h3>BLOOD TEST REPORT</h3>
+
+    <p class="demo">DEMO REPORT – NOT VALID FOR MEDICAL USE</p>
+
+    <p><b>Name:</b> Sudharsan S C M Chellu</p>
+    <p><b>Report Date:</b> 17/11/2026</p>
+    <p><b>Test:</b> Complete Blood Count (CBC)</p>
+
+    <table>
+        <tr>
+            <th>Test Name</th>
+            <th>Result</th>
+            <th>Unit</th>
+        </tr>
+
+        <tr>
+            <td>Haemoglobin</td>
+            <td>Demo value</td>
+            <td>g/dL</td>
+        </tr>
+
+        <tr>
+            <td>Total WBC Count</td>
+            <td>Demo value</td>
+            <td>cells/µL</td>
+        </tr>
+
+        <tr>
+            <td>Platelet Count</td>
+            <td>Demo value</td>
+            <td>lakhs/cumm</td>
+        </tr>
+
+        <tr>
+            <td>Neutrophils</td>
+            <td>Demo value</td>
+            <td>%</td>
+        </tr>
+
+        <tr>
+            <td>Lymphocytes</td>
+            <td>Demo value</td>
+            <td>%</td>
+        </tr>
+    </table>
+
+    <h3>Clinical Note</h3>
+    <p>
+        Viral fever is a possible clinical condition.
+        Actual diagnosis requires a doctor's examination
+        and appropriate laboratory testing.
+    </p>
+
+    <div class="footer">
+        SAMPLE ONLY – NOT AN ACTUAL MEDICAL REPORT
+    </div>
+
+    <center>
+        <button onclick="window.print()">Print Report</button>
+    </center>
+
+</div>
+
+</body>
+</html>
